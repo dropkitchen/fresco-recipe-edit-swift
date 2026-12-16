@@ -23,14 +23,14 @@ let package = Package(
   dependencies: [
     // Ranges, not exact pins: `fresco-ios` depends on Pantry directly AND on this package, and
     // SwiftPM fails a graph whose two paths to one identity disagree.
-    .package(url: "https://github.com/dropkitchen/fresco-pantry-swift", "3.0.0" ..< "4.0.0"),
-    .package(url: "https://github.com/dropkitchen/kitchenos-client-sdk-swift", "2.8.1" ..< "3.0.0")
+    .package(url: "https://github.com/dropkitchen/fresco-pantry-swift", "3.1.0" ..< "4.0.0"),
+    .package(url: "https://github.com/dropkitchen/kitchenos-client-sdk-swift", "3.0.1" ..< "4.0.0")
   ],
   targets: [
     .binaryTarget(
       name: "RecipeEdit",
-      url: "https://github.com/dropkitchen/fresco-recipe-edit-swift/releases/download/v1.6.0/RecipeEdit.xcframework.zip",
-      checksum: "1ef15657acf0298f1f69a3d094be357d14001167b0e48ff53569c394c46263fc"
+      url: "https://github.com/dropkitchen/fresco-recipe-edit-swift/releases/download/v2.0.0/RecipeEdit.xcframework.zip",
+      checksum: "f4441997a7c614c77b3ea874bb457840318510f5ea0919bc67dd6e9d87bc69aa"
     ),
     .target(
       name: "RecipeEditWrapper",

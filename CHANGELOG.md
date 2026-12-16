@@ -217,3 +217,17 @@ produces.
 | Pantry | 3.0.0 (built against) |
 | KitchenOS | 2.8.1 (built against) |
 | TCA | 1.26.1 (compiled in) |
+
+## v2.0.0 — 2026-12-16
+
+| | |
+|---|---|
+| Checksum | `f4441997a7c614c77b3ea874bb457840318510f5ea0919bc67dd6e9d87bc69aa` |
+| Zipped |  16M |
+| Device slice |  29M |
+| Simulator slice |  29M |
+| Built with | Xcode 27.2 |
+| Signed by | Apple Distribution: Adaptics Limited (RH9GNXSHK5) |
+| Pantry | 3.1.0 (built against) |
+| KitchenOS | 3.1.0 (built against) |
+| TCA | 1.26.1 (compiled in) |
